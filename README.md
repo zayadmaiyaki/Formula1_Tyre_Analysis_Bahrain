@@ -35,3 +35,9 @@ This project analyzes how tyre compounds and race progression affect lap times i
 - Pandas – Data manipulation
 - Matplotlib & Seaborn – Visualizations
 - Scikit-learn – Regression modeling
+
+## Version 2: Improved Model
+
+- Cleaned the data: removed lap 1, pit in/out laps, non-green-flag laps and outliers (1,027 to 831 laps).
+- Engineered 12 features, including tyre age, compound-specific degradation, team and driver.
+- R² improved from 0.19 to 0.85 on the test set (0.82 average in 5-fold cross-validation), with a mean absolute error of about 0.4 s per lap.
